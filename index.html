@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#f5ead7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Moss & Mugs">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<title>Moss & Mugs — Cozy Corner Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash" class="splash">
+  <div class="splashIcon"><img src="icon-192.png"></div>
+  <h1>Moss & Mugs</h1>
+  <p>A tiny cozy corner shop</p>
+  <div class="load"><div id="loadbar"></div></div>
+  <span id="loadtext">Opening the shop...</span>
+  <button id="enter" class="primary hidden">Tap to enter ✨</button>
+</div>
+
+<div class="app">
+<header class="top">
+  <button class="pause" id="pause">Ⅱ</button>
+  <div class="level"><b>⭐ 5</b><div class="xp"><span id="xp"></span></div><b>⭐ <span id="rating">4.8</span></b></div>
+  <div class="day"><span>🕘</span> Day <b id="day">1</b> · <span id="openText">Open</span></div>
+  <button class="money">🪙 <b id="coins">120</b></button>
+</header>
+
+<div class="main">
+<aside class="rail">
+  <button class="railBtn active" data-tab="orders">📋<small>Orders</small><i id="orderBadge">2</i></button>
+  <button class="railBtn" data-tab="mail">💌<small>Mail</small></button>
+  <button class="railBtn" data-tab="shop">🛍️<small>Shop</small></button>
+  <button class="railBtn" data-tab="decor">🌿<small>Decor</small></button>
+</aside>
+
+<section class="store">
+  <div class="storeSky">
+    <span class="cloud c1">☁️</span><span class="cloud c2">☁️</span>
+    <span class="flower fl1">🌼</span><span class="flower fl2">🌷</span>
+    <span class="sun">☀️</span>
+  </div>
+
+  <div class="wall">
+    <div class="window">🌳<br><small>Garden view</small></div>
+    <div class="door"><span>OPEN</span><div>🚪</div></div>
+    <div class="shelf">
+      <div class="sign">🍵 TEA</div>
+      <div class="shelfRow"><span>🍵</span><span>🍯</span><span>🫐</span><span>🍪</span></div>
+      <div class="shelfRow"><span>🫖</span><span>🥛</span><span>🍓</span><span>🍋</span></div>
+    </div>
+  </div>
+
+  <div class="floor">
+    <div class="rug"></div>
+    <div class="counter">
+      <div class="counterTop">
+        <div class="register">🧾<small>REGISTER</small></div>
+        <div class="counterSign">MOSS<br><b>&</b><br>MUGS</div>
+        <div class="plant">🪴</div>
+      </div>
+      <div class="counterFront"></div>
+    </div>
+
+    <div class="display">
+      <div class="displayLabel">🍰 SWEETS</div>
+      <div class="cakes"><span>🍪</span><span>🧁</span><span>🍰</span><span>🍩</span></div>
+    </div>
+
+    <div class="customerArea" id="customerArea"></div>
+  </div>
+</section>
+</div>
+
+<footer class="bottom">
+  <button id="tillBtn" class="bigBtn">🧾<b>Till</b><small id="tillSmall">2 orders</small></button>
+  <button id="wholesaleBtn" class="bigBtn">📦<b>Wholesaler</b><small>Restock</small></button>
+  <div class="closing"><span>🌙 Closing jobs</span><button id="endBtn">End the day</button></div>
+  <button id="notebookBtn" class="roundBtn">📖<small>Notebook</small></button>
+  <button id="editBtn" class="roundBtn">🔨<small>Edit</small></button>
+</footer>
+
+<div id="panel" class="panel hidden">
+  <div class="panelCard">
+    <button id="closePanel" class="close">×</button>
+    <div id="panelContent"></div>
+  </div>
+</div>
+<div id="toast" class="toast"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
